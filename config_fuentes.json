@@ -1,0 +1,9 @@
+{
+  "_comentario": "Configuración de la herramienta de altas. El AUM se busca en Finect por ISIN si no subes el factsheet.",
+  "buscar_aum_online": true,
+  "fuente_aum": "Finect (finect.com/fondos-inversion/{ISIN}-x)",
+  "campos_manuales": {
+    "aum": "Si Finect no lo tiene: factsheet de la gestora o a mano",
+    "patrimonio_nota": "El AUM cambia a diario; verifícalo en el alta"
+  }
+}
